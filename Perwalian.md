@@ -4,6 +4,6 @@ Perwalian adalah pertemuan antara mahasiswa dengan dosen walinya, untuk membahas
 * PRS
 * Pertemuan Pasca UTS
 * Bimbingan Skripsi
-* Pertemuan-pertemuan lainnya di ruang dosen wali
+* Konsultasi Akademik
 
 Saat perwalian, mahasiswa mengisi kartu perwalian yang dipegang oleh dosen wali. Mahasiswa diharapkan mengingatkan dosen wali untuk mengisi kartu tersebut, karena berguna untuk bukti akreditasi.
