@@ -1,7 +1,7 @@
 Perwalian adalah pertemuan antara mahasiswa dengan dosen walinya, untuk membahas berbagai hal. Yang terhitung sebagai perwalian adalah:
 
 * Pendaftaran FRS
-* PRS
+* [Perubahan Rencana Studi](Perubahan Rencana Studi)
 * Pertemuan Pasca UTS
 * Bimbingan Skripsi
 * Konsultasi Akademik
